@@ -7,10 +7,10 @@ WAVE = SRC / "planetary_waves"
 REGION = WAVE / "two_region_mechanism_profiles_20261021"
 ERA = SRC / "era5"
 SCRIPTS = {
-    "2": REGION / "plot_figure2_temperature_dailymean_20261121.py",
-    "3": WAVE / "plot_combined_environment_w1_ep_qy_legend_bottom_20261109.py",
-    "4": ERA / "plot_figure4_phase_envelope_180mm_aligned_20261107.py",
-    "5": ERA / "plot_figure5_height_wind_weather_180mm_20261108.py",
+    "2": REGION / "plot_fig2_daily_points_centered.py",
+    "3": WAVE / "plot_figure3_two_storms_20261203.py",
+    "4": ERA / "plot_figure4_two_storms_20261203.py",
+    "5": ERA / "plot_figure5_windkey_20261205.py",
 }
 if len(sys.argv) != 2 or sys.argv[1] not in (*SCRIPTS, "all"):
     raise SystemExit("Usage: python run_figures.py 2|3|4|5|all")

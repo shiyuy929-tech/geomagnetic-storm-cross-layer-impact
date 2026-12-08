@@ -7,3 +7,5 @@ Python scripts used for the working versions of Figures 2–5 are available in `
 The four figure drivers are invoked from the repository root using `python run_figures.py 2` (or `3`, `4`, `5`, `all`). These commands require inputs that are currently **not included**. `requirements.txt` is the recorded package list; the environment and input placement must be checked before a fresh run. The earlier rendering check used Windows and Python 3.10.8; see [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
 
 External datasets, use conditions and acknowledgements are described in [DATA_SOURCES.md](DATA_SOURCES.md). `input_inventory.csv` is an inventory of possible files in a separate working package, not a verified dependency list. No code licence has been assigned; code owners need to decide how the scripts may be reused.
+
+The current Figure 2–5 drivers incorporate the December plotting revisions, including two storm markers and UTC-aligned date ticks. The revised Figure 2 driver requires precomputed daily ozone and temperature tables. See [FIGURE_GUIDE.md](FIGURE_GUIDE.md) for details and reproducibility limitations.
